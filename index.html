@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahadev Gym | Build a stronger you</title>
+<meta name="claude:search" content="A landing page for Mahadev Gym, a local fitness centre, in white and lime green. Visitors browse services and training programmes and reach contact buttons. Demo with replaceable photo slots.">
+<meta name="description" content="Mahadev Gym: strength, fitness and wellness training.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F5F3;--w:#fff;--l:#A6D82E;--ll:#DDF3A5;--g:#659C20;--t:#17191B;--s:#737373;--b:#E8E9E5;--d:#202124;--sh:0 14px 40px #2021240f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(90px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--t);font:15px/1.6 Manrope,Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+h1,h2,h3{line-height:1.08;letter-spacing:-.035em;font-weight:800}
+h1{font-size:clamp(44px,6.4vw,80px)}h2{font-size:clamp(32px,3.6vw,44px);margin:10px 0 14px}h3{font-size:18px}
+em{font-style:normal;color:var(--l)}p{color:var(--s)}
+.tag{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:800;color:var(--g)}.tag:before{content:"";width:10px;height:10px;border-radius:9px;background:var(--l)}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:13px 24px;border-radius:99px;border:1px solid var(--b);background:var(--w);font-weight:800;font-size:13px;box-shadow:var(--sh);transition:.3s;cursor:pointer}
+.btn:hover{background:var(--ll);transform:translateY(-2px)}.btn.dk{background:var(--d);color:#fff}.btn.dk:hover{background:var(--g)}
+.btn i,.go{font-style:normal;transition:.3s}.btn:hover i{transform:translateX(4px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;padding:12px 16px}
+nav{max-width:1140px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:8px 10px 8px 18px;border-radius:99px;background:#ffffffb8;backdrop-filter:blur(16px);border:1px solid #fff;box-shadow:var(--sh)}
+.logo{display:flex;gap:10px;align-items:center;font-weight:800}
+.links{display:flex;gap:6px;font-size:13px;font-weight:600}.links a{padding:7px 14px;border-radius:99px;transition:.3s}.links a.on{background:var(--w);box-shadow:var(--sh)}
+#menu{display:none;border:0;background:var(--l);width:42px;height:42px;border-radius:50%;font-size:20px;color:var(--t)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding-top:30px;padding-bottom:30px}
+.badge{display:inline-block;background:var(--ll);padding:5px 14px;border-radius:99px;font-size:11px;font-weight:800;margin-bottom:18px}
+h1 span{display:block;animation:up .8s both}h1 span:nth-child(2){animation-delay:.12s}h1 span:nth-child(3){animation-delay:.24s}
+.hero p{max-width:420px;margin:20px 0 26px}.row{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;margin-top:32px}.stats div{padding-right:34px;margin-right:34px;border-right:1px solid #ddd}.stats div:last-child{border:0}.stats b{font-size:32px;display:block;line-height:1.2}.stats small{color:var(--s)}
+.art{position:relative;height:540px;animation:in 1s .2s both}
+.blob{position:absolute;inset:5% 0 0;border-radius:42% 12% 38% 14%;background:radial-gradient(circle at 55% 40%,var(--l),var(--ll) 55%,#ddf3a500 80%)}
+.ph{position:relative;overflow:hidden;background:linear-gradient(145deg,#e9ebe4,#d3d8c8);display:grid;place-items:center;text-align:center;color:#4d5340;font-size:12px;font-weight:600;padding:8px;border-radius:24px;cursor:pointer}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}.ph:hover img{transform:scale(1.05)}
+.art>.ph{position:absolute;inset:3% 9% 0;border-radius:200px 200px 28px 28px;background:linear-gradient(#ffffff55,#ffffffcc)}
+.float{position:absolute;background:#ffffffd9;backdrop-filter:blur(12px);border-radius:18px;padding:12px 16px;box-shadow:var(--sh);font-size:12px;animation:bob 6s ease-in-out infinite}
+.float b{display:block;font-size:15px}
+.bar{height:6px;width:130px;background:var(--b);border-radius:9px;margin-top:6px}.bar:after{content:"";display:block;width:68%;height:100%;background:var(--l);border-radius:9px}
+.av{display:flex;padding:6px 14px 6px 6px;border-radius:99px}.av i{width:32px;height:32px;border-radius:50%;background:var(--ll);border:2px solid #fff;margin-right:-8px}
+.star{position:absolute;right:0;top:45%;color:var(--l);font-size:42px}
+.panel{background:linear-gradient(135deg,#fff,#fbfbfa);border:1px solid #fff;border-radius:30px;box-shadow:var(--sh);padding:32px;margin-bottom:28px}
+.serv{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:18px;align-items:center}.serv p{margin-bottom:18px}
+.card{background:var(--w);border:1px solid var(--b);border-radius:22px;box-shadow:var(--sh);transition:.35s}.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px #2021241c}
+.serv .card{padding:22px;height:100%}.serv .card p{font-size:13px;margin:8px 0 0}.card svg{width:34px;height:34px;fill:none;stroke:var(--t);stroke-width:1.8;stroke-linecap:round;margin-bottom:22px}
+.go{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--bg);font-weight:800}a:hover>.go{background:var(--l);transform:translateX(4px)}
+.serv .go{margin:12px 0 0 auto}
+.feat{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;align-items:center;margin-bottom:28px}
+.feat>.a{position:relative}.feat>.a .ph{height:390px}.prog{left:14px;bottom:14px;display:flex;gap:16px;align-items:end}.cols{display:flex;gap:4px;align-items:end}.cols i{width:7px;background:var(--l);border-radius:3px}
+.meal{position:relative}.meal .ph{aspect-ratio:1;border-radius:50%;border:12px solid #fff;box-shadow:var(--sh)}.leaf{right:0;top:0;font-size:24px;border-radius:50%}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}.head p{max-width:300px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid .card{display:flex;align-items:center;gap:12px;padding:8px 12px 8px 8px}.grid .ph{width:92px;height:80px;border-radius:15px;font-size:10px;flex:none}.grid div:nth-child(2){flex:1}.grid h3{font-size:15px}.grid small{color:var(--s)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);padding:24px 0;text-align:center}.three>div{padding:0 20px}.three>div+div{border-left:1px solid var(--b)}.three a{font-weight:800;font-size:13px;color:var(--g)}
+.cta{text-align:center;padding:64px 24px;background:radial-gradient(circle at 10% 110%,var(--ll),transparent 45%),radial-gradient(circle at 92% -10%,var(--ll),transparent 40%),#fff}.cta p{margin-bottom:24px}.cta .row{justify-content:center}
+footer{display:grid;grid-template-columns:.8fr 1fr 1fr;gap:30px;align-items:center;padding-top:30px;padding-bottom:30px}
+.soc{display:flex;gap:14px;margin-top:12px;font-weight:800;font-size:13px}
+form{display:flex;background:var(--w);padding:6px;border-radius:99px;box-shadow:var(--sh);margin-top:10px}input{flex:1;min-width:0;border:0;padding:0 14px;font:inherit;background:none}form button{border:0;width:42px;height:42px;border-radius:50%;background:var(--l);cursor:pointer;font-size:18px}
+.base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid var(--b);padding-top:18px;padding-bottom:24px;font-size:12px;color:var(--s)}
+#toast{position:fixed;left:50%;bottom:0;margin-bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,200%);background:var(--d);color:#fff;padding:12px 20px;border-radius:16px;width:max-content;max-width:90vw;opacity:0;transition:.35s;z-index:20}#toast.show{transform:translate(-50%,0);opacity:1}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}@keyframes in{from{opacity:0;transform:translateX(40px)}}@keyframes bob{50%{translate:0 -9px}}
+@media(max-width:980px){.serv{grid-template-columns:repeat(3,1fr)}.serv>div:first-child{grid-column:1/-1}.feat{grid-template-columns:1fr 1fr}.meal{grid-column:1/-1;max-width:380px;width:100%;margin:auto}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.links{display:none;position:absolute;left:16px;right:16px;top:74px;flex-direction:column;background:#fff;padding:14px;border-radius:24px;box-shadow:var(--sh)}.links.open{display:flex}#menu{display:block}nav>.btn{display:none}.hero,.serv,.feat,.grid,.three,footer{grid-template-columns:1fr}.art{height:440px}.panel{padding:22px}.three>div{padding:16px}.three>div+div{border-left:0;border-top:1px solid var(--b)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<header><nav>
+<a class="logo" href="#home"><svg width="34" height="30" viewBox="0 0 34 30"><path d="M0 30V0h7l10 13L27 0h7v30h-8V14l-9 11-9-11v16z" fill="#17191B"/><path d="M26 30V14l8-10v26z" fill="#A6D82E"/></svg>MAHADEV GYM</a>
+<div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#programs">Programs</a><a href="#contact">Contact</a></div>
+<a class="btn dk" href="#contact">Get Started <i>→</i></a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+</nav></header>
+<main>
+<section id="home" class="wrap hero">
+<div><div class="badge">YOUR FITNESS. YOUR TRANSFORMATION.</div>
+<h1><span>Build a</span><span>Stronger You</span><span><em>With Mahadev.</em></span></h1>
+<p>Train harder. Grow stronger. Become the best version of yourself. Your fitness journey starts here at Mahadev Gym.</p>
+<div class="row"><a class="btn dk" href="#contact">Start Your Journey <i>→</i></a><a class="btn" href="#services">Explore Gym</a></div>
+<div class="stats"><div><b data-n="500" data-s="+">500+</b><small>Fitness goals*</small></div><div><b data-n="100" data-s="%">100%</b><small>Commitment*</small></div></div><small style="color:var(--s)">*Sample figures</small></div>
+<div class="art"><div class="blob"></div><div class="ph" data-img="hero">Add hero photo<br>Man doing dumbbell curls</div>
+<div class="float av" style="left:0;top:8%"><i></i><i></i><i></i></div>
+<div class="float" style="right:0;top:20%">Workout Activity<b>Active Session</b><div class="bar"></div></div>
+<div class="star">✦</div>
+<div class="float" style="left:0;bottom:7%;font-weight:800">DISCIPLINE • CONSISTENCY • STRENGTH</div></div>
+</section>
+<div class="wrap">
+<section id="services" class="panel serv rv">
+<div><div class="tag">WHAT WE OFFER</div><h2>Transform Your <em>Fitness Journey</em></h2><p>Everything you need to build strength, improve your fitness and create a healthier lifestyle.</p><a class="btn" href="#programs">Explore Services <i>→</i></a></div>
+<div class="card"><svg viewBox="0 0 24 24"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg><h3>Personal Training</h3><p>Focused workouts designed to help you reach your fitness goals.</p></div>
+<div class="card"><svg viewBox="0 0 24 24"><path d="M12 7C9 5 4 7 5 13s4 9 7 7c3 2 6-1 7-7s-4-8-7-6zm0 0c0-2 1-4 3-4"/></svg><h3>Fitness &amp; Nutrition</h3><p>Build better habits with a balanced approach to fitness.</p></div>
+<div class="card"><svg viewBox="0 0 24 24"><path d="M2 12h5l2-6 5 13 3-7h5"/></svg><h3>Strength &amp; Wellness</h3><p>Improve strength, endurance and overall fitness.</p><a class="go" href="#programs" aria-label="View programmes">→</a></div>
+</section>
+<section id="about" class="feat rv">
+<div class="a"><div class="ph" data-img="woman">Add photo<br>Woman with shaker bottle</div><div class="float prog"><div>YOUR FITNESS JOURNEY<b>+85%</b><small>Sample graphic</small></div><div class="cols"><i style="height:10px"></i><i style="height:18px"></i><i style="height:26px"></i><i style="height:36px"></i></div></div></div>
+<div><div class="tag">FITNESS &amp; STRENGTH</div><h2>Fuel Your Body. <em>Build Your Strength.</em></h2><p style="margin-bottom:22px">Discover a better approach to fitness through consistent training, smart habits and the right guidance.</p><a class="btn" href="#programs">Learn More <i>→</i></a></div>
+<div class="meal"><div class="ph" data-img="meal">Add photo<br>Healthy meal bowl</div><div class="float leaf">🌿</div></div>
+</section>
+<section id="programs" class="panel rv"><div class="head"><div><div class="tag">OUR PROGRAMS</div><h2>Find Your Perfect<br><em>Workout Style</em></h2></div><p>Choose a training approach that matches your goals, experience and lifestyle.</p><a class="btn" href="#contact">View All <i>→</i></a></div><div class="grid" id="grid"></div><p style="font-size:12px;margin-top:14px">Sample programmes, to be confirmed by the gym.</p></section>
+<section class="panel three rv">
+<div><h3>⚡ Train With Purpose</h3><p>Make every workout count.</p><a href="#services">Discover More →</a></div>
+<div><h3>🎯 Your Fitness Journey</h3><p>Build consistency, one day at a time.</p><a href="#contact">Get Started →</a></div>
+<div><h3>💪 Stronger Every Day</h3><p>Progress through dedication.</p><a href="#programs">Explore →</a></div>
+</section>
+<section id="contact" class="panel cta rv"><h2>Ready to Become <em>Stronger?</em></h2><p>Take the first step towards a stronger, healthier and more confident you.</p><div class="row"><a class="btn dk wa" href="#">Join Mahadev Gym <i>→</i></a><a class="btn wa" href="#">Contact Us</a></div></section>
+</div>
+</main>
+<footer class="wrap">
+<svg viewBox="0 0 200 130" style="width:100%;max-width:240px" aria-hidden="true"><path d="M0 130L20 10h45l35 55 55-55h45l-20 120h-45l9-62-45 48-33-48-11 62z" fill="#17191B"/><path d="M0 130L40 45l5 25-22 60zM160 130l20-120h20L182 130z" fill="#A6D82E"/></svg>
+<div><h3>MAHADEV GYM</h3><p>Stronger Today. Healthier Tomorrow.</p><div class="soc"><a href="#" class="so">Instagram</a><a href="#" class="so">Facebook</a><a href="#" class="so">YouTube</a></div></div>
+<div><h3>Stay Connected</h3><p>Get updates, fitness inspiration and gym announcements.</p><form id="news"><input type="email" required placeholder="Enter your email" aria-label="Email"><button aria-label="Subscribe">→</button></form></div>
+</footer>
+<div class="wrap base"><span>© 2026 Mahadev Gym. All rights reserved.</span><span class="row"><a href="#" class="pv">Privacy Policy</a><a href="#" class="tm">Terms of Service</a><a href="#contact">Contact</a></span></div>
+<div id="toast" role="status"></div>
+<script>
+// EDIT HERE. Photos: paste a data: URI (or, for self-hosting, a file name / URL).
+const CONFIG={whatsapp:"",images:{hero:"",woman:"",meal:"",loss:"",muscle:"",pt:"",yoga:"",hiit:"",beginner:""}};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$('#grid').innerHTML=[['loss','Weight Loss','Build healthy habits.'],['muscle','Muscle Building','Train for strength.'],['pt','Personal Training','Focused individual guidance.'],['yoga','Yoga & Flexibility','Improve mobility.'],['hiit','HIIT Training','Build endurance.'],['beginner','Beginner Fitness','Start with confidence.']].map(([k,t,s])=>`<a class="card" href="#contact"><div class="ph" data-img="${k}">Add photo</div><div><h3>${t}</h3><small>${s}</small></div><span class="go">→</span></a>`).join('');
+let timer;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>t.classList.remove('show'),3200)};
+const put=(el,src)=>{let i=el.querySelector('img')||el.appendChild(new Image);i.alt=el.dataset.img+' fitness photo';i.loading=el.dataset.img==='hero'?'eager':'lazy';i.onerror=()=>i.remove();i.src=src};
+$$('.ph').forEach(el=>{const src=CONFIG.images[el.dataset.img];if(src)return put(el,src);
+el.onclick=e=>{e.preventDefault();const f=document.createElement('input');f.type='file';f.accept='image/*';f.onchange=()=>{if(f.files[0]){put(el,URL.createObjectURL(f.files[0]));toast('Preview only. It clears when the page reloads.')}};f.click()}});
+$$('.wa').forEach(a=>{if(CONFIG.whatsapp){a.href='https://wa.me/'+CONFIG.whatsapp;a.target='_blank'}else a.onclick=e=>{e.preventDefault();toast('Demo: the gym’s WhatsApp number goes here.')}});
+$$('.so,.pv,.tm').forEach(a=>a.onclick=e=>{e.preventDefault();toast('Demo: this link will be added with the gym’s details.')});
+$('#news').onsubmit=e=>{e.preventDefault();e.target.reset();toast('Demo only: your email was not saved.')};
+const menu=$('#menu'),links=$('.links'),set=o=>{links.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>set(!links.classList.contains('open'));links.onclick=()=>set(false);
+const spy=()=>{let c='home';$$('section[id]').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)c=s.id});if(innerHeight+scrollY>=document.body.scrollHeight-4)c='contact';$$('.links a').forEach(a=>a.classList.toggle('on',a.hash==='#'+c));if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('.blob').style.transform=`translateY(${scrollY*.08}px)`};
+addEventListener('scroll',spy,{passive:true});spy();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});$$('.rv').forEach(el=>io.observe(el));
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$$('[data-n]').forEach(b=>{let t0;const step=t=>{t0??=t;const p=Math.min((t-t0)/1400,1);b.textContent=Math.round(b.dataset.n*(1-(1-p)**3))+b.dataset.s;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+</script></body></html>
